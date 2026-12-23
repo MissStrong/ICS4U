@@ -1,6 +1,6 @@
 # [Link to Video](https://www.youtube.com/watch?v=tJqeWEXRt4g)
 
-So far we've been using `java.io.Scanner` for reading user input. Although it works and has simple syntax, it is not a good idea to use it when you want your program to run fast.
+So far we've been using `java.util.Scanner` for reading user input. Although it works and has simple syntax, it is not a good idea to use it when you want your program to run fast.
 
 For contests such as the Canadian Computing Competition, it is highly recommended that you use `java.io.BufferedReader` instead. It makes use of a **buffer** (temporary storage) instead of processing each keystroke as it is typed. According to [DMOJ](https://dmoj.ca/tips/#java-input), `BufferedReader` is 100 times faster than `Scanner`.
 
@@ -12,7 +12,7 @@ You will need the following imports:
 
 All the examples below need to be in a `try` block where the `catch` block catches an `IOException`.
 
-Here is how to read a single character. The `read()` method returns the ASCII value of a character, so you need to convert it back into a character.
+Here is how to read a single character. The `read()` method returns the integer value of a UTF-16 code unit (or -1 at end of input), so you need to convert it back into a character.
 
 ```java
 BufferedReader br = new BufferedReader(new InputStreamReader(System.in)); // creates the reader
